@@ -1,3 +1,6 @@
+# Member 1 - Ahmad: FDA client
+# Fetches drug label + recall data from openFDA and cleans it for the app.
+
 """FDAClient: talks to the openFDA Drug Labeling and Recall (Enforcement) APIs."""
 
 from collections.abc import Mapping
