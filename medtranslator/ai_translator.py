@@ -1,3 +1,6 @@
+# Member 2 - [Amina Danmaliki]: AI translator
+# Translate FDA drug information...
+
 """AITranslator: rewrites FDA label text in plain language with the Gemini API.
 
 If there is no API key, or Gemini fails, it falls back to a simple offline
