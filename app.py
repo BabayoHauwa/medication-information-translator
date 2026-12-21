@@ -25,6 +25,9 @@ LANGUAGE_OPTIONS: Final[list[str]] = [
     "Spanish",
     "French",
     "Chinese",
+    "Hausa",
+    "Yoruba",
+    "Igbo",
 ]
 
 st.set_page_config(
